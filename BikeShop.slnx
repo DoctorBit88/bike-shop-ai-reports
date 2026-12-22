@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BikeShop.App/BikeShop.App.csproj" />
+  <Project Path="BikeShop.Checks/BikeShop.Checks.csproj" />
+  <Project Path="BikeShop.Reporting/BikeShop.Reporting.csproj" />
+</Solution>

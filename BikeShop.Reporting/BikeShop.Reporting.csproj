@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- No WPF here: the same library can serve a web page. -->
+  <ItemGroup>
+    <PackageReference Include="DevExpress.Reporting.Core" Version="$(DevExpressVersion)" />
+    <PackageReference Include="Microsoft.Extensions.AI" Version="10.11.0" />
+  </ItemGroup>
+</Project>

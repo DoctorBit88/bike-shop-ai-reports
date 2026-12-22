@@ -1,0 +1,24 @@
+<!-- AIChatControl hosts a Blazor component, so the application needs the Razor SDK. -->
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <!-- The chat needs the Windows Runtime projections: the target must name a Windows version. -->
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="DevExpress.AIIntegration.Wpf.Chat" Version="$(DevExpressVersion)" />
+    <PackageReference Include="DevExpress.Wpf.Printing" Version="$(DevExpressVersion)" />
+    <PackageReference Include="DevExpress.Wpf.ThemesLW" Version="$(DevExpressVersion)" />
+    <PackageReference Include="Azure.AI.OpenAI" Version="2.1.0" />
+    <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="10.11.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- The chat package brings the Windows Forms implicit usings along. -->
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BikeShop.Reporting\BikeShop.Reporting.csproj" />
+  </ItemGroup>
+</Project>
